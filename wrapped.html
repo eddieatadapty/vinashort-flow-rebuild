@@ -1,0 +1,439 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>VinaShort Wrapped 2026</title>
+<meta name="description" content="VinaShort’s first season, its prices and five ideas for 2027, in a snow globe from Adapty.">
+<meta property="og:title" content="VinaShort, your 2026 in a snow globe">
+<meta property="og:description" content="VinaShort’s first season, its prices and five ideas for 2027, in a snow globe from Adapty.">
+<meta property="og:url" content="https://eddieatadapty.github.io/vinashort-flow-rebuild/wrapped.html">
+<meta property="og:image" content="https://eddieatadapty.github.io/vinashort-flow-rebuild/assets/wrapped/vinashort-wrapped-og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://eddieatadapty.github.io/vinashort-flow-rebuild/assets/wrapped/vinashort-wrapped-og.jpg">
+<link rel="icon" href="assets/brand/appstore-icon.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@500..900&amp;family=Playfair+Display:ital,wght@1,600..800&amp;family=Noto+Sans+SC:wght@500;700;900&amp;display=swap" rel="stylesheet">
+<style>
+@property --s1{syntax:'<color>';inherits:true;initial-value:#101530}
+@property --s2{syntax:'<color>';inherits:true;initial-value:#22305c}
+@property --s3{syntax:'<color>';inherits:true;initial-value:#c77a8a}
+:root{--deep:#1a1013;--warm:#fcd7ad;--snow:#fff8f3;--snow2:#eadbd2;--ink:#231d1d;--inkacc:#b3400f;--num:#f5ca25;--btn:#fcd7ad;--btnink:#231d1d;--mini:#b3400f;--base:#2a181c;--base1:#4c212a;--base2:#150c0e;--g1:#24121a;--g2:#5b2332;--g3:#c98a6c;--halo:rgba(248,108,37,.38);--fd:'Inter','Noto Sans SC',sans-serif;--fe:'Playfair Display','Noto Sans SC',serif;--fes:italic;--few:700;--fw:800}
+*{box-sizing:border-box;margin:0}
+html,body{height:100%;overflow:hidden;background:var(--deep);color:#fff;font-family:var(--fd);-webkit-font-smoothing:antialiased}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--warm);outline-offset:3px;border-radius:8px}
+em{font-family:var(--fe);font-style:var(--fes,italic);font-weight:var(--few,600);color:var(--warm);letter-spacing:-.01em}
+#root{position:fixed;inset:0;overflow:clip;--u:min(100vw/390,100svh/760);transition:--s1 1.4s,--s2 1.4s,--s3 1.4s;
+  background:linear-gradient(180deg,var(--s1) 0%,var(--s2) 46%,var(--s3) 82%)}
+@media(min-width:860px){#root{--u:min(100vw/1180,100svh/740)}}
+#front,#snow{z-index:4}
+canvas{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.layer{position:absolute;left:0;bottom:0;transition:transform 1.5s cubic-bezier(.45,.05,.15,1);will-change:transform;pointer-events:none}
+.layer svg{display:block;overflow:visible}
+#moon{position:absolute;width:calc(var(--u)*74);height:calc(var(--u)*74);border-radius:50%;left:76%;top:15%;transition:transform 1.6s cubic-bezier(.45,.05,.15,1),opacity 1.2s;
+  background:radial-gradient(circle at 38% 34%,#fffdf2,#ffeec4 60%,#f6d48f);box-shadow:0 0 calc(var(--u)*60) calc(var(--u)*14) rgba(255,232,176,.32)}
+#sun{position:absolute;left:50%;bottom:16%;width:calc(var(--u)*330);height:calc(var(--u)*330);margin-left:calc(var(--u)*-165);border-radius:50%;opacity:0;transform:translateY(60%);transition:transform 2.6s cubic-bezier(.2,.7,.2,1),opacity 1.6s;
+  background:radial-gradient(circle,#fff6d8 0 22%,rgba(255,214,130,.75) 34%,rgba(255,190,110,0) 70%)}
+#root.dawn #sun{opacity:1;transform:none}
+
+/* ── the globe ── */
+#gift{position:absolute;inset:0;transition:opacity .7s}
+.bokeh{position:absolute;inset:0;overflow:clip}
+.bokeh i{position:absolute;left:var(--x);top:var(--y);width:var(--s);height:var(--s);border-radius:50%;background:radial-gradient(circle,var(--c) 0 58%,transparent 72%);opacity:.2;filter:blur(calc(var(--s)*.09));animation:tw 3.2s ease-in-out infinite;animation-delay:var(--dl)}
+@keyframes tw{0%,100%{opacity:.14}50%{opacity:.34}}
+.sill{position:absolute;left:-5%;right:-5%;bottom:0;height:var(--sill);background:linear-gradient(180deg,#fff,var(--snow) 30%,var(--snow2));border-radius:50% 50% 0 0/14% 14% 0 0;box-shadow:0 -10px 50px rgba(255,255,255,.12)}
+.gtext{position:absolute;z-index:3}
+.kick{font-weight:700;font-size:calc(var(--u)*12.5);letter-spacing:.01em;color:var(--warm)}
+.gtext h1{font-weight:var(--fw,800);font-size:calc(var(--u)*44);line-height:1.02;letter-spacing:-.03em;margin:calc(var(--u)*8) 0 calc(var(--u)*12);text-wrap:balance}
+.gtext p{font-size:calc(var(--u)*15.5);line-height:1.45;font-weight:500;color:rgba(255,255,255,.86);text-wrap:pretty}
+.globe{position:absolute;width:var(--D);height:calc(var(--D)*1.24);z-index:2;cursor:grab;touch-action:none;transform-origin:50% 96%;-webkit-tap-highlight-color:transparent}
+.globe:active{cursor:grabbing}
+.ball{position:absolute;left:0;top:0;width:var(--D);height:var(--D);border-radius:50%;overflow:hidden;isolation:isolate;background:linear-gradient(180deg,var(--g1),var(--g2) 60%,var(--g3));box-shadow:0 0 calc(var(--D)*.24) var(--halo)}
+.ball svg.town{position:absolute;inset:0;width:100%;height:100%}
+.ball .art{position:absolute;left:50%;bottom:14%;width:25%;transform:translateX(-50%);filter:drop-shadow(0 6px 14px rgba(0,0,0,.4))}
+.ball .bank{position:absolute;left:0;right:0;bottom:0;width:100%;height:100%}
+.ball canvas{z-index:4}
+.glass{position:absolute;left:0;top:0;width:var(--D);height:var(--D);z-index:5;pointer-events:none}
+.stand{position:absolute;left:50%;bottom:0;width:calc(var(--D)*.86);transform:translateX(-50%);z-index:6;filter:drop-shadow(0 calc(var(--D)*.03) calc(var(--D)*.03) rgba(20,24,50,.38))}
+.plate{position:absolute;z-index:7;left:50%;bottom:calc(var(--D)*.071);transform:translateX(-50%);width:calc(var(--D)*.52);text-align:center;color:#3a2606;font-weight:700;font-size:calc(var(--D)*.036);line-height:1.12}
+.plate b{display:block;font-family:var(--fe);font-style:var(--fes,italic);font-size:calc(var(--D)*.056);font-weight:700}
+.cta{display:inline-flex;align-items:center;justify-content:center;min-height:calc(var(--u)*50);padding:0 calc(var(--u)*28);border-radius:99px;font-weight:800;font-size:calc(var(--u)*17);background:var(--btn);color:var(--btnink);box-shadow:0 8px 26px rgba(0,0,0,.24)}
+.cta:hover{filter:brightness(1.06)}
+.gfoot{position:absolute;z-index:4;left:0;right:0;bottom:0;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:calc(var(--u)*12) calc(var(--u)*20) max(calc(var(--u)*14),env(safe-area-inset-bottom));color:var(--ink);font-size:calc(var(--u)*13);font-weight:600}
+.gfoot a{color:var(--ink);display:inline-block;padding:8px 0}
+.lang{display:inline-flex;gap:2px;background:rgba(20,30,60,.1);border-radius:99px;padding:3px}
+.lang a{padding:5px 11px;border-radius:99px;text-decoration:none}.lang a.on{background:var(--ink);color:#fff}
+.lang:empty{display:none}
+.act{position:absolute;z-index:4;text-align:center}
+.act small{display:block;margin-top:calc(var(--u)*8);font-size:calc(var(--u)*12.5);font-weight:600;color:var(--ink)}
+/* phone layout: words, globe, button on the snow */
+#gift{--D:min(76vw,43svh);--sill:27svh}
+.gtext{left:calc(var(--u)*24);right:calc(var(--u)*24);top:max(7svh,28px);text-align:center}
+.globe{left:calc(50% - var(--D)/2);bottom:calc(var(--sill)*.72)}
+.act{left:0;right:0;bottom:calc(var(--sill)*.27)}
+@media(min-width:860px){
+  #gift{--D:min(66svh,43vw);--sill:17svh}
+  .gtext{left:8vw;right:auto;width:38vw;top:17svh;text-align:left}
+  .gtext h1{font-size:calc(var(--u)*70)}.gtext p{font-size:calc(var(--u)*19);max-width:34em}.kick{font-size:calc(var(--u)*15)}
+  .globe{left:auto;right:8vw;bottom:calc(var(--sill)*.3)}
+  .act{left:8vw;right:auto;bottom:calc(var(--sill) + 17svh);text-align:left;display:flex;align-items:center;gap:18px}
+  .act small{margin:0;color:rgba(255,255,255,.8);font-size:calc(var(--u)*14)}
+  .gfoot{padding-left:8vw;padding-right:8vw}
+}
+.minis{position:absolute;z-index:8;inset:0;pointer-events:none}
+.mini{position:absolute;opacity:0;background:#fff;color:var(--ink);border-radius:14px;padding:9px 13px 10px;box-shadow:0 10px 30px rgba(10,14,40,.34);font-weight:600;font-size:12px;line-height:1.2;white-space:nowrap}
+.mini b{display:block;font-size:24px;font-weight:800;letter-spacing:-.03em;color:var(--mini)}
+#flash{position:absolute;inset:0;z-index:20;background:radial-gradient(circle,#fff,var(--snow));opacity:0;pointer-events:none}
+
+/* ── the story ── */
+#story{position:absolute;inset:0;opacity:0;visibility:hidden;transition:opacity .6s}
+#story.on{opacity:1;visibility:visible}
+.bulbs{position:absolute;z-index:9;left:0;right:0;top:0;height:calc(var(--u)*44);pointer-events:none}
+.bulbs svg{width:100%;height:100%;overflow:visible;display:block}
+.bar{position:absolute;z-index:10;left:calc(var(--u)*22);right:calc(var(--u)*14);top:calc(var(--u)*46);display:flex;align-items:center;gap:10px;font-weight:700;font-size:calc(var(--u)*13)}
+.bar img{height:calc(var(--u)*26);width:auto;border-radius:calc(var(--u)*6);display:block}
+.bar span{opacity:.86;flex:1}
+.bar button{width:44px;height:44px;display:grid;place-items:center;border-radius:50%}
+.bar button:hover{background:rgba(255,255,255,.14)}
+.bar svg{width:18px;height:18px;fill:none;stroke:#fff;stroke-width:2.4;stroke-linecap:round}
+.txt{position:absolute;z-index:6;left:calc(var(--u)*22);right:calc(var(--u)*22);top:calc(var(--u)*98);visibility:hidden;opacity:0;transition:opacity .35s,visibility .35s}
+.txt.on{opacity:1;visibility:visible;transition-delay:.25s}
+.txt>.k{font-weight:700;color:var(--warm);font-size:calc(var(--u)*14)}
+.txt h2{font-weight:var(--fw,800);font-size:calc(var(--u)*36);line-height:1.05;letter-spacing:-.03em;margin:calc(var(--u)*6) 0 0;text-wrap:balance}
+.txt .p{font-size:calc(var(--u)*15.5);line-height:1.46;font-weight:500;color:rgba(255,255,255,.93);margin-top:calc(var(--u)*12);text-wrap:pretty}
+.big{font-weight:var(--fw,800);font-size:calc(var(--u)*82);line-height:.98;letter-spacing:-.05em;margin-top:calc(var(--u)*6);color:var(--num)}
+.big.r{font-size:calc(var(--u)*62);white-space:nowrap}
+.big i{font-style:normal;font-size:.62em;margin-left:.08em}
+.lab{font-weight:700;font-size:calc(var(--u)*16);margin-top:calc(var(--u)*2)}
+.qs{display:grid;gap:calc(var(--u)*12);margin-top:calc(var(--u)*16)}
+.q{background:rgba(255,255,255,.96);color:var(--ink);border-radius:calc(var(--u)*16);padding:calc(var(--u)*13) calc(var(--u)*16);font-size:calc(var(--u)*15.5);line-height:1.38;font-weight:600;transform:rotate(-1.1deg);box-shadow:0 8px 24px rgba(8,12,34,.22)}
+.q+.q{transform:rotate(.9deg);margin-left:calc(var(--u)*18)}
+.q small{display:block;font-weight:600;font-size:calc(var(--u)*12);opacity:.72;margin-top:calc(var(--u)*5)}
+.rows{margin-top:calc(var(--u)*16);display:grid;gap:calc(var(--u)*11);grid-template-columns:minmax(calc(var(--u)*64),max-content) 1fr;column-gap:calc(var(--u)*12)} /* one number column for every row, as wide as the widest number (102 in Inter) */
+.row{display:grid;grid-template-columns:calc(var(--u)*64) 1fr;grid-template-columns:subgrid;grid-column:1/-1;align-items:center;gap:calc(var(--u)*12);font-size:calc(var(--u)*15);line-height:1.3;font-weight:600}
+.row b{font-size:calc(var(--u)*44);font-weight:var(--fw,800);letter-spacing:-.05em;line-height:1;color:var(--num)}
+.note{margin-top:calc(var(--u)*16);font-size:calc(var(--u)*13.5);line-height:1.42;font-weight:600;background:rgba(255,255,255,.13);border-radius:calc(var(--u)*13);padding:calc(var(--u)*11) calc(var(--u)*14)}
+.note b{color:var(--warm)}
+.ideas{margin-top:calc(var(--u)*14);display:grid;gap:calc(var(--u)*9)}
+.idea{display:grid;grid-template-columns:calc(var(--u)*46) 1fr;align-items:stretch;background:#fff;color:var(--ink);border-radius:calc(var(--u)*13);overflow:hidden;box-shadow:0 6px 18px rgba(8,12,34,.2)}
+.idea .bow{background:var(--c);display:grid;place-items:center}
+.idea .bow svg{width:62%}
+.idea div{padding:calc(var(--u)*9) calc(var(--u)*12);font-weight:700;font-size:calc(var(--u)*14.5);line-height:1.25}
+.idea small{display:block;font-size:calc(var(--u)*12.5);font-weight:700;color:var(--inkacc);margin-top:2px}
+.nums{display:grid;gap:calc(var(--u)*10);margin-top:calc(var(--u)*10)}
+.chip{display:inline-block;margin-top:calc(var(--u)*14);background:var(--btn);color:var(--btnink);border-radius:99px;padding:calc(var(--u)*7) calc(var(--u)*14);font-weight:800;font-size:calc(var(--u)*13)}
+.btns{display:grid;gap:calc(var(--u)*10);margin-top:calc(var(--u)*18);max-width:calc(var(--u)*420)}
+.btns a{display:flex;justify-content:space-between;align-items:center;min-height:calc(var(--u)*50);padding:0 calc(var(--u)*20);border-radius:99px;text-decoration:none;font-weight:800;font-size:calc(var(--u)*16);background:rgba(255,255,255,.96);color:var(--ink)}
+.btns a:first-child{background:var(--btn);color:var(--btnink)}
+.btns a:hover{filter:brightness(1.05)}
+.replay{margin-top:calc(var(--u)*10);font-weight:700;font-size:calc(var(--u)*13.5);text-decoration:underline;min-height:44px}
+.src{position:absolute;z-index:6;left:calc(var(--u)*22);right:calc(var(--u)*22);bottom:max(calc(var(--u)*16),env(safe-area-inset-bottom));color:var(--ink);font-size:calc(var(--u)*11.5);line-height:1.42;font-weight:500;visibility:hidden;opacity:0;transition:opacity .4s}
+.src.on{visibility:visible;opacity:1;transition-delay:.4s}
+.txt .rv{opacity:0;transform:translateY(14px)}
+.txt.on .rv{opacity:1;transform:none;transition:opacity .55s,transform .7s cubic-bezier(.2,.8,.2,1);transition-delay:calc(.28s + var(--i)*.13s)}
+.txt.on .q.rv{transform:rotate(-1.1deg)}.txt.on .q.rv+.q{transform:rotate(.9deg)}
+.pic{position:absolute;z-index:3;transform:translateX(120vw);transition:transform 1.25s cubic-bezier(.3,.7,.15,1);filter:drop-shadow(0 14px 26px rgba(6,10,34,.42))}
+.pic.on{transform:none}.pic.gone{transform:translateX(-120vw)}
+.pic img{display:block;width:100%}
+.pic.shot img{border-radius:calc(var(--u)*16)}
+.hang{position:absolute;z-index:3;left:0;right:0;transform:translateX(120vw);transition:transform 1.25s cubic-bezier(.3,.7,.15,1)}
+.hang.on{transform:none}.hang.gone{transform:translateX(-120vw)}
+.hang figure{position:absolute;margin:0;transform-origin:50% calc(var(--s)*-60px);animation:sway 5.2s ease-in-out infinite alternate;animation-delay:var(--dl)}
+.hang::before{content:"";position:absolute;left:-5%;right:-5%;top:calc(var(--u)*-20);height:calc(var(--u)*14);border-bottom:2px solid rgba(255,255,255,.5);border-radius:0 0 50% 50%}
+.hang figure::before{content:"";position:absolute;left:50%;bottom:100%;width:2px;height:var(--h);background:rgba(255,255,255,.5)}
+.hang img{display:block;width:100%;border-radius:calc(var(--u)*12);border:calc(var(--u)*5) solid #fff;box-shadow:0 14px 30px rgba(6,10,34,.4)}
+@keyframes sway{from{transform:rotate(-2.2deg)}to{transform:rotate(2.2deg)}}
+.tap{position:absolute;z-index:5;inset:calc(var(--u)*96) 0 0}
+.arrow{display:none}
+@media(min-width:860px){
+  .txt{left:8vw;right:auto;width:44vw;top:calc(var(--u)*128)}
+  .txt h2{font-size:calc(var(--u)*52)}.txt .p{font-size:calc(var(--u)*18);max-width:36em}.txt>.k{font-size:calc(var(--u)*16)}
+  .big{font-size:calc(var(--u)*112)}.big.r{font-size:calc(var(--u)*86)}.lab{font-size:calc(var(--u)*20)}
+  .q{font-size:calc(var(--u)*18)}.rows{grid-template-columns:minmax(calc(var(--u)*88),max-content) 1fr}.row{font-size:calc(var(--u)*18)}.row b{font-size:calc(var(--u)*58)}
+  .txt:has(.ideas){width:56vw}.ideas{gap:calc(var(--u)*10)}.idea div{font-size:calc(var(--u)*17);display:flex;justify-content:space-between;align-items:center;gap:16px}.idea small{font-size:calc(var(--u)*14.5);white-space:nowrap}
+  .note{font-size:calc(var(--u)*15)}
+  .nums{display:flex;gap:calc(var(--u)*40);width:max-content}.nums .big.r{font-size:calc(var(--u)*66)}
+  .btns{display:flex;max-width:none;width:max-content}.hang::before{left:51%}.btns a{gap:12px}
+  .rows{gap:calc(var(--u)*6)}
+  .bar{left:8vw;right:7vw;font-size:calc(var(--u)*14)}
+  .src{left:8vw;right:auto;width:52vw;font-size:max(12px,calc(var(--u)*12.5))}
+  .arrow{display:grid;place-items:center;position:absolute;z-index:11;top:46%;width:48px;height:48px;border-radius:50%;background:rgba(255,255,255,.14)}
+  .arrow:hover{background:rgba(255,255,255,.28)}
+  .arrow svg{width:20px;height:20px;fill:none;stroke:#fff;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
+  #prev{left:2vw}#next{right:2vw}
+}
+/* ── the email GIF: 600×400, or 600×600 with ?sq ── */
+.gif #gift{--D:266px;--sill:52px}
+.gif .gfoot,.gif .act small{display:none}
+.gif .gtext{left:28px;right:auto;width:276px;top:42px;text-align:left}
+.gif .kick{font-size:13px}.gif .gtext h1{font-size:40px;margin:7px 0 11px}.gif .gtext p{font-size:14.5px;line-height:1.42}
+.gif .globe{left:auto;right:24px;bottom:14px}
+.gif .act{left:28px;right:auto;bottom:66px;text-align:left;display:block}
+.gif .cta{min-height:42px;font-size:15px;padding:0 20px}
+.gif.sq #gift{--D:318px;--sill:84px}
+.gif.sq .gtext{left:36px;right:36px;width:auto;top:26px;text-align:center}.gif.sq .gtext h1{font-size:42px;margin:4px 0 6px}
+.gif.sq .globe{left:141px;right:auto;bottom:26px}
+.gif.sq .gtext p{display:none}
+.gif.sq .act{left:auto;right:22px;bottom:16px}
+@media(prefers-reduced-motion:reduce){.layer,.pic,.hang,#moon,#sun{transition-duration:.01s}.hang figure,.bokeh i{animation:none}}
+</style>
+</head>
+<body>
+<div id="root">
+  <div id="sun"></div><canvas id="stars"></canvas><div id="moon"></div>
+  <div id="story" aria-live="polite">
+    <div class="layer" id="far"></div><div class="layer" id="mid"></div><div class="layer" id="near"></div>
+    <canvas id="fw"></canvas>
+    <div id="pics"></div>
+    <div class="layer" id="front"></div>
+    <canvas id="snow"></canvas>
+    <div class="bulbs" id="bulbs"></div>
+    <div class="bar"><img id="barLogo" alt=""><span id="barT"></span>
+      <button id="pause" aria-label="Pause"><svg viewBox="0 0 20 20"><path d="M7 4v12M13 4v12"/></svg></button>
+      <button id="close" aria-label="Back to the globe"><svg viewBox="0 0 20 20"><path d="M5 5l10 10M15 5L5 15"/></svg></button></div>
+    <div class="tap" id="tap"></div>
+    <div id="texts"></div>
+    <button class="arrow" id="prev" aria-label="Previous card"><svg viewBox="0 0 20 20"><path d="M12 4l-6 6 6 6"/></svg></button>
+    <button class="arrow" id="next" aria-label="Next card"><svg viewBox="0 0 20 20"><path d="M8 4l6 6-6 6"/></svg></button>
+  </div>
+  <div id="gift">
+    <div class="bokeh" id="bokeh"></div>
+    <div class="sill"></div>
+    <div class="gtext"><div class="kick" id="gk"></div><h1 id="gh"></h1><p id="gp"></p></div>
+    <div class="globe" id="globe" role="button" tabindex="0">
+      <div class="ball"><svg class="town" id="town" viewBox="0 0 400 400"></svg><img class="art" id="gart" alt=""><svg class="bank" viewBox="0 0 400 400" preserveAspectRatio="none"><path d="M0 330 Q70 306 150 322 T300 318 T400 326 V400 H0Z" fill="var(--snow)"/><path d="M0 352 Q110 332 220 350 T400 344 V400 H0Z" fill="#fff"/></svg><canvas id="flakes"></canvas></div>
+      <svg class="glass" viewBox="0 0 400 400"><defs>
+        <radialGradient id="gl1" cx=".5" cy=".5" r=".5"><stop offset=".8" stop-color="#fff" stop-opacity="0"/><stop offset=".94" stop-color="#fff" stop-opacity=".16"/><stop offset="1" stop-color="#fff" stop-opacity=".62"/></radialGradient>
+        <linearGradient id="gl2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".8"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+        <radialGradient id="gl3" cx=".5" cy=".96" r=".6"><stop offset="0" stop-color="#0a1030" stop-opacity=".42"/><stop offset="1" stop-color="#0a1030" stop-opacity="0"/></radialGradient></defs>
+        <circle cx="200" cy="200" r="200" fill="url(#gl3)"/><circle cx="200" cy="200" r="199" fill="url(#gl1)"/>
+        <path d="M46 176 A158 158 0 0 1 150 52 Q92 96 72 186 Q58 194 46 176Z" fill="url(#gl2)"/>
+        <ellipse cx="168" cy="44" rx="15" ry="7" fill="#fff" opacity=".6" transform="rotate(-20 168 44)"/>
+        <path d="M352 226 A156 156 0 0 1 268 344" fill="none" stroke="#fff" stroke-opacity=".42" stroke-width="7" stroke-linecap="round"/></svg>
+      <svg class="stand" viewBox="0 0 344 124"><defs>
+        <linearGradient id="st1" x1="0" x2="1"><stop offset="0" stop-color="var(--base2)"/><stop offset=".22" stop-color="var(--base)"/><stop offset=".45" stop-color="var(--base1)"/><stop offset=".78" stop-color="var(--base)"/><stop offset="1" stop-color="var(--base2)"/></linearGradient>
+        <linearGradient id="st2" x1="0" x2="1"><stop offset="0" stop-color="#9c6f1e"/><stop offset=".3" stop-color="#ffe7a3"/><stop offset=".55" stop-color="#dcab4b"/><stop offset=".8" stop-color="#fbdc8c"/><stop offset="1" stop-color="#8d6218"/></linearGradient></defs>
+        <path d="M46 14 Q172 46 298 14 L316 96 Q172 122 28 96Z" fill="url(#st1)"/>
+        <path d="M42 8 Q172 40 302 8 L305 24 Q172 56 39 24Z" fill="url(#st2)"/>
+        <path d="M20 92 Q172 120 324 92 L330 106 Q172 138 14 106Z" fill="url(#st2)"/>
+        <path d="M76 50 Q172 68 268 50 L272 90 Q172 106 72 90Z" fill="url(#st2)"/></svg>
+      <div class="plate"><b id="p1"></b><span id="p2"></span></div>
+    </div>
+    <div class="act"><button class="cta" id="open"></button><small id="os"></small></div>
+    <div class="gfoot"><span class="lang" id="lang"></span><a id="skip"></a></div>
+    <div class="minis" id="minis"></div>
+  </div>
+  <div id="flash"></div>
+</div>
+<noscript><style>#gift,#story{display:none}</style><nav id="nojs" style="position:absolute;inset:0;z-index:30;display:grid;place-content:center;gap:18px;text-align:center;font-weight:700"><a href="https://eddieatadapty.github.io/vinashort-flow-rebuild/?view=proto">Open the prototype</a><a href="https://eddieatadapty.github.io/vinashort-flow-rebuild/">Read the full audit</a><a href="https://calendly.com/d/cty4-37z-zqj">Book a demo</a></nav></noscript>
+<script type="application/json" id="data">{"slug": "vinashort", "app": "VinaShort", "live": "https://eddieatadapty.github.io/vinashort-flow-rebuild/", "desc": "VinaShort’s first season, its prices and five ideas for 2027, in a snow globe from Adapty.", "icon": "assets/brand/appstore-icon.jpg", "globeArt": "assets/wrapped/globe-god.png", "town": "screens", "seed": 20260914, "font": {"url": "https://fonts.googleapis.com/css2?family=Inter:wght@500..900&family=Playfair+Display:ital,wght@1,600..800&family=Noto+Sans+SC:wght@500;700;900&display=swap", "fd": "'Inter','Noto Sans SC',sans-serif", "fe": "'Playfair Display','Noto Sans SC',serif", "few": 700}, "c": {"deep": "#1a1013", "warm": "#fcd7ad", "snow": "#fff8f3", "snow2": "#eadbd2", "ink": "#231d1d", "inkacc": "#b3400f", "num": "#f5ca25", "btn": "#fcd7ad", "btnink": "#231d1d", "base": ["#2a181c", "#4c212a", "#150c0e"], "glass": ["#24121a", "#5b2332", "#c98a6c"], "halo": "rgba(248,108,37,.38)", "far": "#4a2733", "tree": "#2c3a33", "tree2": "#24302a", "acc": "#f86c25", "town": ["#f86c25", "#915ef9", "#fb5c4f", "#f5ca25", "#e8a57a"], "bulbs": ["#f5ca25", "#f86c25", "#915ef9", "#fb5c4f"], "wraps": ["#b3400f", "#4c212a", "#5d3aa8", "#8f2a22", "#6b4c10"]}, "sky": {"gift": ["#1c1015", "#3a1a24", "#6b2c36"], "dusk": ["#20121a", "#45202b", "#d9825a"], "night": ["#150c11", "#2a1520", "#4b2332"], "midnight": ["#0d070a", "#1e0f16", "#382030"], "dawn": ["#28141d", "#4f2130", "#f0a878"]}, "names": {"en": "EN", "zh": "中文"}, "htmlLang": {"zh": "zh-Hans"}, "t": {"en": {"bar": "Wrapped 2026", "b1": "Open the prototype", "b2": "Read the full audit", "b3": "Book a demo", "replay": "Watch it again", "gift": {"k": "To VinaShort, from Adapty", "h": "Your first season, <em>in a snow globe.<\/em>", "p": "Your shows, your own numbers and five ideas for 2027 are under the glass.", "gifp": "Your shows and five ideas for 2027.", "b": "Shake the globe", "gifb": "Shake it →", "s": "11 cards, about a minute", "to": "To VinaShort", "skip": "Skip to the audit", "minis": [{"n": "$4.61", "t": "a week on Monthly VIP"}, {"n": "5", "t": "ideas for 2027"}, {"n": "+10–20%", "t": "first purchases"}], "from": "from Adapty"}, "cards": [{"k": "VinaShort Wrapped 2026", "h": "A new app, <em>just in time for winter.<\/em>", "p": "VinaShort reached the App Store on 14 September 2026. We went through its page, its shows and its prices the way a new viewer would.", "hang": ["assets/crop/p-shi.jpg", "assets/crop/p-bill.jpg", "assets/crop/p-mommy.jpg"], "src": "Release date: your App Store page. Posters: your Google Play screenshots."}, {"k": "What you promise", "bigFirst": 1, "big": "4", "lab": "kinds of story: romance, revenge, fantasy and suspense", "quotes": [{"q": "“Big emotions in every short.”", "by": "Your App Store subtitle"}, {"q": "“…made for commutes, breaks and late-night binges.”", "by": "Your App Store description"}], "src": "Your US App Store page, read 23 December 2026. No ratings yet, so no reviews here."}, {"k": "Your numbers", "h": "Already <em>a full night’s binge.<\/em>", "rows": [{"n": "102", "t": "episodes of Mr. Shi’s Stand-In Ex"}, {"n": "80", "t": "episodes of A Date with the God of Wealth"}, {"n": "61", "t": "episodes of Billionaire’s Betrayal"}, {"n": "7", "t": "days of check-in, +10 coins each"}], "note": "<b>A gift for members:<\/b> every regular and VIP drama, without ads, while VIP is on.", "src": "Shows and episodes: your Google Play screenshots. Check-in: your App Store screenshots. Members: your Google Play description.", "ms": 11000}, {"k": "A first launch", "h": "Episode 1, <em>from the first tap.<\/em>", "p": "Your page promises big emotions in every short. In our version, the show on the page they tapped starts playing before anything else.", "pic": "assets/hero/welcome.png", "src": "The screen is our proposal, in your design."}, {"k": "Your prices", "h": "Monthly VIP is <em>$4.61 a week.<\/em>", "p": "That is 34% less than Weekly VIP at $6.99. Say it on the paywall, and let Monthly be the plan picked first.", "chip": "Idea 04 · +5–15% VIP purchases", "pic": "assets/hero/paywall-a.png", "src": "US App Store In-App Purchases: $19.99 × 12 ÷ 52."}, {"k": "Under the glass", "h": "Five ideas <em>for 2027<\/em>", "ideas": [{"t": "Open on the show the page promised", "r": "+5–10% day-1 retention"}, {"t": "A first win before any price", "r": "+5–10% first-week retention"}, {"t": "Lock at the cliffhanger, and name the show", "r": "+10–20% first purchases"}, {"t": "Say what VIP gives, make Monthly the value", "r": "+5–15% VIP purchases"}, {"t": "Catch the people who close it", "r": "+3–8% first purchases"}], "src": "Ranges are Adapty’s for a change of this size, not measured on VinaShort.", "ms": 11000}, {"k": "The biggest gift", "h": "Lock the cliffhanger, <em>name the show.<\/em>", "big": "+10–20%", "lab": "first purchases", "p": "Episode 7 of Billionaire’s Betrayal is locked, and the coins to open it are one tap away.", "pic": "assets/wrapped/paywall-b.png"}, {"k": "One more idea", "h": "A first win <em>before any price.<\/em>", "p": "Day 1 of your check-in, done on the first launch: 110 coins in hand before the paywall shows.", "chip": "Idea 02 · +5–10% first-week retention", "pic": "assets/hero/do-b.png", "src": "Check-in and coins as your App Store screenshots show them."}, {"k": "A gift for the season", "h": "Lunar New Year, <em>6 February 2027.<\/em>", "p": "Many families welcome the God of Wealth in the first days of the year. A Date with the God of Wealth could lead your Home that week.", "pic": "assets/wrapped/paywall-c.png", "src": "A seasonal observation, not a number from your data."}, {"k": "Midnight", "h": "What 2027 <em>could look like<\/em>", "nums": [{"n": "+10–20%", "t": "first purchases"}, {"n": "+5–10%", "t": "day-1 retention"}], "src": "The ideas overlap, so they don’t add up. Test them one at a time."}, {"k": "1 January 2027", "h": "Happy new year, <em>VinaShort.<\/em>", "p": "The full audit is one tap away: three first launches in your design, one per audience, with all five ideas on their screens.", "end": 1, "src": "From Adapty. Sources: App Store (US, Hong Kong) and Google Play listings, 23 December 2026."}]}, "zh": {"bar": "2026 回顾", "b1": "打开原型", "b2": "阅读完整分析", "b3": "预约演示", "replay": "再看一次", "gift": {"k": "Adapty 送给 VinaShort", "h": "你的第一季，<em>装进水晶球。<\/em>", "p": "你的剧、你自己的数字，和给 2027 的五个点子，都在玻璃里。", "gifp": "你的剧，和给 2027 的五个点子。", "b": "摇一摇", "gifb": "摇一摇 →", "s": "11 张卡片，大约一分钟", "to": "给 VinaShort", "skip": "直接看分析", "minis": [{"n": "HK$34.15", "t": "月度 VIP 每周"}, {"n": "5", "t": "个 2027 点子"}, {"n": "+10–20%", "t": "首次购买"}], "from": "Adapty 敬赠"}, "cards": [{"k": "VinaShort 2026 回顾", "h": "新 App，<em>赶上冬天。<\/em>", "p": "VinaShort 在 2026 年 9 月 14 日上架 App Store。我们用新观众的眼光，看了它的页面、剧和价格。", "hang": ["assets/crop/p-shi.jpg", "assets/crop/p-bill.jpg", "assets/crop/p-mommy.jpg"], "src": "上架日期：你的 App Store 页面。海报：你的 Google Play 截图。"}, {"k": "你的承诺", "bigFirst": 1, "big": "4", "lab": "种故事：爱情、复仇、奇幻、悬疑", "quotes": [{"q": "“Big emotions in every short.”", "by": "你的 App Store 副标题（“每一集都有大情绪”，我们的翻译）"}, {"q": "“…made for commutes, breaks and late-night binges.”", "by": "你的 App Store 描述（“为通勤、休息和深夜追剧而做”，我们的翻译）"}], "src": "美国 App Store 页面，2026 年 12 月 23 日查看。还没有评分，所以这里没有评论。"}, {"k": "你自己的数字", "h": "已经够<em>追一整晚。<\/em>", "rows": [{"n": "102", "t": "集《Mr. Shi’s Stand-In Ex》"}, {"n": "80", "t": "集《A Date with the God of Wealth》"}, {"n": "61", "t": "集《Billionaire’s Betrayal》"}, {"n": "7", "t": "天签到，每天 +10 金币"}], "note": "<b>给会员的礼物：<\/b>VIP 期间，所有普通剧和 VIP 剧都能免广告观看。", "src": "剧集与集数：你的 Google Play 截图。签到：你的 App Store 截图。会员：你的 Google Play 描述。", "ms": 11000}, {"k": "第一次打开", "h": "点开，<em>就是第 1 集。<\/em>", "p": "你的页面承诺每一集都有大情绪。在我们的版本里，用户点进来的那部剧，会最先开始播放。", "pic": "assets/wrapped/welcome-zh.png", "src": "画面是我们的提案，用你的设计。"}, {"k": "你的价格", "h": "每周只要 <em>HK$34.15。<\/em>", "p": "这是月度 VIP（HK$148）折算的价格，比每周 HK$58 的周度 VIP 少 41%。在付费页上说清楚，并让月度成为默认选中的方案。", "chip": "点子 04 · VIP 购买 +5–15%", "pic": "assets/wrapped/paywall-a-zh.png", "src": "香港 App Store 内购：HK$148 × 12 ÷ 52。"}, {"k": "玻璃里的礼物", "h": "给 2027 的<em>五个点子<\/em>", "ideas": [{"t": "打开就播放商店页承诺的那部剧", "r": "次日留存 +5–10%"}, {"t": "付费前先拿到第一份奖励", "r": "首周留存 +5–10%"}, {"t": "在悬念处上锁，并说出剧名", "r": "首次购买 +10–20%"}, {"t": "说清 VIP 有什么，让月度更划算", "r": "VIP 购买 +5–15%"}, {"t": "留住关掉付费页的人", "r": "首次购买 +3–8%"}], "src": "范围是 Adapty 对这类改动的预估，并非 VinaShort 的实测。", "ms": 11000}, {"k": "最大的礼物", "h": "在悬念处上锁，<em>说出剧名。<\/em>", "big": "+10–20%", "lab": "首次购买", "p": "《Billionaire’s Betrayal》第 7 集上锁了，解锁的金币只差一下。", "pic": "assets/wrapped/paywall-b-zh.png"}, {"k": "再一个点子", "h": "付费前，<em>先拿到奖励。<\/em>", "p": "第一次打开就完成第 1 天签到：付费页出现前，手里已经有 110 金币。", "chip": "点子 02 · 首周留存 +5–10%", "pic": "assets/wrapped/do-b-zh.png", "src": "签到与金币，按你的 App Store 截图。"}, {"k": "给这个季节", "h": "农历新年，<em>2027 年 2 月 6 日。<\/em>", "p": "很多家庭在新年头几天迎财神。那一周，可以让《A Date with the God of Wealth》排在首页第一位。", "pic": "assets/wrapped/paywall-c-zh.png", "src": "季节观察，不是你的数据。"}, {"k": "午夜", "h": "2027 <em>可能的样子<\/em>", "nums": [{"n": "+10–20%", "t": "首次购买"}, {"n": "+5–10%", "t": "次日留存"}], "src": "点子之间有重叠，不能相加。一次测试一个。"}, {"k": "2027 年 1 月 1 日", "h": "新年快乐，<em>VinaShort。<\/em>", "p": "完整分析只差一下：三种第一次打开的体验，每个受众一种，用你的设计，五个点子都在画面上。", "end": 1, "src": "Adapty 敬赠。来源：App Store（美国、香港）与 Google Play 页面，2026 年 12 月 23 日。中文为我们的翻译。"}]}}, "demo": "https://calendly.com/d/cty4-37z-zqj"}</script>
+<script>
+(() => {
+const D = JSON.parse(document.getElementById('data').textContent);
+const Q = new URLSearchParams(location.search), $ = s => document.querySelector(s);
+const langs = Object.keys(D.t), L = langs.includes(Q.get('lang')) ? Q.get('lang') : langs[0], T = D.t[L];
+document.documentElement.lang = (D.htmlLang || {})[L] || {zh:'zh-Hant'}[L] || L; /* htmlLang: {zh:'zh-Hans'} for Simplified */
+const GIF = Q.has('gif'), SQ = Q.has('sq'), RM = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const root = $('#root'), C = D.c, N = T.cards.length;
+const link = p => { const q = [p, L !== langs[0] ? 'lang=' + L : ''].filter(Boolean).join('&'); return D.live + (q ? '?' + q : ''); };
+const TAU = Math.PI * 2, clamp = (x, a, b) => Math.max(a, Math.min(b, x)), ease = x => x * x * (3 - 2 * x);
+const rng = s => () => (s = (s * 16807) % 2147483647) / 2147483647;
+const wide = () => innerWidth >= 860;
+
+/* ── each app's own little town. (x = left, y = ground line, h = height) → svg ── */
+const W1 = C.warm, SN = C.snow;
+const win = (x, y, w, h, on) => `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${Math.min(w, h) * .14}" fill="${on ? W1 : 'rgba(10,14,40,.34)'}"/>`;
+const cap = (x, y, w, t) => `<path d="M${x - 3} ${y + t} Q${x - 4} ${y - t * .7} ${x + w * .22} ${y - t * .35} Q${x + w * .5} ${y - t * 1.25} ${x + w * .78} ${y - t * .35} Q${x + w + 4} ${y - t * .7} ${x + w + 3} ${y + t} Q${x + w * .82} ${y + t * .3} ${x + w * .66} ${y + t * 1.3} Q${x + w * .5} ${y + t * .3} ${x + w * .34} ${y + t * 1.1} Q${x + w * .16} ${y + t * .3} ${x - 3} ${y + t}Z" fill="${SN}"/>`;
+const gable = (x, y, w, rh, t) => `<path d="M${x - 7} ${y + 5} L${x + w / 2} ${y - rh - 6} L${x + w + 7} ${y + 5} L${x + w - 4} ${y + 3} L${x + w * .75} ${y - rh * .42 + t} L${x + w / 2} ${y - rh + t * 1.3} L${x + w * .28} ${y - rh * .42 + t * .7} L${x + 4} ${y + 3}Z" fill="${SN}" stroke="${SN}" stroke-width="5" stroke-linejoin="round"/>`;
+const TOWN = {
+  candles(x, y, h, r, i) { const w = h * (.3 + r() * .12), c = C.town[i % C.town.length], b = h * .78, m = x + w / 2; let s = `<path d="M${m} ${y - h} V${y}" stroke="${c}" stroke-width="${w * .09}" stroke-linecap="round"/><circle cx="${m}" cy="${y - h}" r="${w * .1}" fill="${W1}"/><rect x="${x}" y="${y - b}" width="${w}" height="${b}" rx="${w * .1}" fill="${c}"/>`;
+    const n = 3, g = w / (n * 1.7 + .7), rows = Math.floor(b / (g * 2)) - 1; for (let a = 0; a < rows; a++) for (let k = 0; k < n; k++) s += win(x + g * .7 + k * g * 1.7, y - b + g * 1.7 + a * g * 2, g, g * 1.2, r() > .42);
+    return [s + cap(x, y - b, w, w * .13), w]; },
+  kennels(x, y, h, r, i) { const w = h * .92, c = C.town[i % C.town.length], b = h * .56, m = x + w / 2; const bone = `<g transform="translate(${m} ${y - b - h * .1}) scale(${h / 190})" fill="${SN}"><rect x="-17" y="-5" width="34" height="10"/><circle cx="-18" cy="-6" r="8"/><circle cx="-18" cy="6" r="8"/><circle cx="18" cy="-6" r="8"/><circle cx="18" cy="6" r="8"/></g>`;
+    return [`<path d="M${x} ${y} V${y - b} L${m} ${y - h} L${x + w} ${y - b} V${y}Z" fill="${c}"/><path d="M${m - w * .23} ${y} V${y - b * .48} A${w * .23} ${w * .23} 0 0 1 ${m + w * .23} ${y - b * .48} V${y}Z" fill="${r() > .3 ? W1 : 'rgba(10,14,40,.45)'}"/>${bone}${gable(x, y - b, w, h - b, h * .05)}`, w]; },
+  books(x, y, h, r, i) { const c = C.town[i % C.town.length]; if (i % 3 === 1) { const w = h * .86, b = h * .58, m = x + w / 2; /* a cottage with an open book for a roof */
+      return [`<rect x="${x + w * .1}" y="${y - b}" width="${w * .8}" height="${b}" fill="${c}"/><path d="M${x - w * .08} ${y - b * .92} L${m} ${y - h} L${x + w * 1.08} ${y - b * .92} L${x + w * 1.04} ${y - b * .8} L${m} ${y - h * .86} L${x - w * .04} ${y - b * .8}Z" fill="${SN}"/><path d="M${x - w * .1} ${y - b * .96} L${m} ${y - h * 1.05} L${x + w * 1.1} ${y - b * .96}" fill="none" stroke="${C.acc}" stroke-width="${h * .035}" stroke-linejoin="round" stroke-linecap="round"/>${win(m - w * .27, y - b * .66, w * .2, w * .22, r() > .2)}${win(m + w * .07, y - b * .66, w * .2, w * .22, r() > .4)}<path d="M${m - w * .09} ${y} v${-b * .3} a${w * .09} ${w * .09} 0 0 1 ${w * .18} 0 V${y}Z" fill="${W1}"/>`, w]; }
+    const w = h * (.24 + r() * .08); return [`<rect x="${x}" y="${y - h}" width="${w}" height="${h}" rx="${w * .1}" fill="${c}"/><path d="M${x} ${y - h * .86} h${w} M${x} ${y - h * .81} h${w} M${x} ${y - h * .12} h${w}" stroke="${W1}" stroke-width="${w * .05}"/>${win(x + w * .28, y - h * .7, w * .44, w * .5, r() > .3)}${win(x + w * .28, y - h * .5, w * .44, w * .5, r() > .5)}${win(x + w * .28, y - h * .3, w * .44, w * .5, r() > .2)}${cap(x, y - h, w, w * .14)}`, w]; },
+  huts(x, y, h, r, i) { const c = C.town[i % C.town.length]; if (i % 3 === 2) { const w = h * .62, m = x + w * .45; /* a tip-up by an ice hole, flag up: a bite */
+      return [`<ellipse cx="${m}" cy="${y - h * .02}" rx="${w * .34}" ry="${h * .06}" fill="${C.deep}" opacity=".75"/><path d="M${m} ${y - h * .02} V${y - h * .78}" stroke="${SN}" stroke-width="${h * .03}" stroke-linecap="round"/><path d="M${m} ${y - h * .78} l${w * .42} ${h * .1} l${-w * .42} ${h * .1}Z" fill="${C.acc}"/><path d="M${m - w * .3} ${y - h * .04} L${m + w * .3} ${y - h * .04}" stroke="${SN}" stroke-width="${h * .03}" stroke-linecap="round"/>`, w]; }
+    const w = h * (.78 + r() * .14), hl = h * .8, hr = h * .6; /* an ice-fishing shanty: shed roof, stovepipe, lit window */
+    return [`<path d="M${x + w * .72} ${y - hr} V${y - h * 1.02}" stroke="${C.deep}" stroke-width="${w * .08}"/><path d="M${x + w * .66} ${y - h * 1.04} h${w * .12}" stroke="${C.deep}" stroke-width="${w * .05}" stroke-linecap="round"/><circle cx="${x + w * .8}" cy="${y - h * 1.14}" r="${h * .045}" fill="${SN}" opacity=".5"/><circle cx="${x + w * .88}" cy="${y - h * 1.24}" r="${h * .035}" fill="${SN}" opacity=".35"/><path d="M${x} ${y} L${x} ${y - hl} L${x + w} ${y - hr} L${x + w} ${y}Z" fill="${c}"/>${win(x + w * .14, y - hl * .66, w * .28, w * .24, r() > .2)}<path d="M${x + w * .56} ${y} v${-hr * .64} h${w * .26} V${y}Z" fill="${r() > .5 ? W1 : 'rgba(10,14,40,.4)'}"/><path d="M${x - 6} ${y - hl - 3} L${x + w + 6} ${y - hr + 1}" stroke="${SN}" stroke-width="${h * .09}" stroke-linecap="round"/>`, w]; },
+  tents(x, y, h, r, i) { const w = h * 1.25, c = C.town[i % C.town.length], m = x + w / 2; return [`<path d="M${m} ${y - h} v${-h * .2}" stroke="${SN}" stroke-width="${h * .025}"/><path d="M${m} ${y - h * 1.2} l${h * .24} ${h * .075} l${-h * .24} ${h * .075}Z" fill="${C.acc}"/><path d="M${x} ${y} Q${m - w * .16} ${y - h * .5} ${m} ${y - h} Q${m + w * .16} ${y - h * .5} ${x + w} ${y}Z" fill="${c}"/><path d="M${m - w * .16} ${y} Q${m - w * .05} ${y - h * .4} ${m} ${y - h * .7} Q${m + w * .05} ${y - h * .4} ${m + w * .16} ${y}Z" fill="${W1}"/><path d="M${m - w * .1} ${y - h * .66} Q${m - w * .03} ${y - h * .85} ${m} ${y - h - 4} Q${m + w * .03} ${y - h * .85} ${m + w * .1} ${y - h * .66} Q${m + w * .05} ${y - h * .75} ${m} ${y - h * .66} Q${m - w * .05} ${y - h * .77} ${m - w * .1} ${y - h * .66}Z" fill="${SN}"/>`, w]; },
+  speakers(x, y, h, r, i) { const c = C.town[i % C.town.length]; /* unMix: speaker cabinets, level-meter towers and a little studio */
+    if (i % 3 === 0) { const w = h * .62, b = h * .92, m = x + w / 2, R = w * .3; return [`<rect x="${x}" y="${y - b}" width="${w}" height="${b}" rx="${w * .1}" fill="${c}"/><circle cx="${m}" cy="${y - b * .3}" r="${R}" fill="rgba(10,14,40,.4)"/><circle cx="${m}" cy="${y - b * .3}" r="${R * .78}" fill="none" stroke="${W1}" stroke-width="${w * .035}"/><circle cx="${m}" cy="${y - b * .3}" r="${R * .22}" fill="${W1}"/><circle cx="${m}" cy="${y - b * .72}" r="${R * .45}" fill="rgba(10,14,40,.4)"/><circle cx="${m}" cy="${y - b * .72}" r="${R * .18}" fill="${r() > .3 ? W1 : SN}"/>${cap(x, y - b, w, w * .12)}`, w]; }
+    if (i % 3 === 1) { const bw = h * .17, gap = bw * .22; let s = '', X = x; const hs = [.62 + r() * .2, .9 + r() * .1, .5 + r() * .25, .75 + r() * .2];
+      hs.forEach((k, j) => { const bh = h * k, cc = C.town[(i + j) % C.town.length]; s += `<rect x="${X}" y="${y - bh}" width="${bw}" height="${bh}" rx="${bw * .14}" fill="${cc}"/>`; const n = Math.floor(bh / (bw * .62)) - 1; for (let a = 0; a < n; a++) s += win(X + bw * .2, y - bh + bw * .4 + a * bw * .62, bw * .6, bw * .4, a >= n - Math.ceil(n * (.45 + r() * .4))); s += cap(X, y - bh, bw, bw * .16); X += bw + gap; });
+      return [s, X - x - gap]; }
+    const w = h * .86, b = h * .58, m = x + w / 2; return [`<path d="M${x} ${y} V${y - b} L${m} ${y - h} L${x + w} ${y - b} V${y}Z" fill="${c}"/><circle cx="${m}" cy="${y - b * .62}" r="${w * .17}" fill="${r() > .25 ? W1 : 'rgba(10,14,40,.4)'}"/><path d="M${m - w * .1} ${y - b * .62} q${w * .05} ${-w * .09} ${w * .1} 0 t${w * .1} 0" fill="none" stroke="${c}" stroke-width="${w * .03}" stroke-linecap="round"/><path d="M${m - w * .09} ${y} v${-b * .3} h${w * .18} V${y}" fill="${W1}"/>${gable(x, y - b, w, h - b, h * .05)}`, w]; },
+  screens(x, y, h, r, i) { const c = C.town[i % C.town.length]; if (i % 3 === 1) { const w = h * 1.02, b = h * .6, m = x + w / 2, sh = h * .17; /* a little cinema: marquee with bulbs, lit doors */
+      let s = `<rect x="${x + w * .06}" y="${y - b}" width="${w * .88}" height="${b}" fill="${c}"/><path d="M${x + w * .02} ${y - b} L${m} ${y - h} L${x + w * .98} ${y - b}Z" fill="${C.deep}"/>${gable(x + w * .02, y - b, w * .96, h - b, h * .05)}<rect x="${x - w * .02}" y="${y - b - sh * .2}" width="${w * 1.04}" height="${sh}" rx="${sh * .2}" fill="${C.deep}"/>`;
+      for (let k = 0; k < 9; k++) s += `<circle cx="${x + w * .04 + k * w * .115}" cy="${y - b + sh * .3}" r="${h * .016}" fill="${k % 2 ? W1 : C.acc}"/>`;
+      return [s + `<path d="M${m - w * .2} ${y} V${y - b * .5} H${m + w * .2} V${y}Z" fill="${W1}"/><path d="M${m} ${y} V${y - b * .5}" stroke="${c}" stroke-width="${h * .02}"/>${win(x + w * .12, y - b * .62, w * .14, w * .14, r() > .3)}${win(x + w * .74, y - b * .62, w * .14, w * .14, r() > .3)}`, w]; }
+    const w = h * (.44 + r() * .08), p = w * .1, rx = w * .18; /* a tall phone standing like a tower: a short drama playing on its screen */
+    const on = r() > .25, sy = y - h + p * 1.6, sh2 = h - p * 3.2, cx = x + w / 2, cy = sy + sh2 * .48, t = w * .16;
+    return [`<rect x="${x}" y="${y - h}" width="${w}" height="${h}" rx="${rx}" fill="${c}"/><rect x="${x + p}" y="${sy}" width="${w - p * 2}" height="${sh2}" rx="${rx * .6}" fill="${on ? W1 : 'rgba(10,14,40,.45)'}"/>${on ? `<path d="M${cx - t * .45} ${cy - t * .6} L${cx + t * .65} ${cy} L${cx - t * .45} ${cy + t * .6}Z" fill="${c}"/><rect x="${x + p * 2}" y="${sy + sh2 * .84}" width="${(w - p * 4) * (.3 + r() * .5)}" height="${p * .45}" rx="${p * .2}" fill="${c}" opacity=".8"/>` : ''}<rect x="${cx - w * .12}" y="${y - h + p * .55}" width="${w * .24}" height="${p * .5}" rx="${p * .25}" fill="${C.deep}"/>${cap(x + rx * .3, y - h, w - rx * .6, w * .12)}`, w]; },
+  chalk(x, y, h, r, i) { const c = C.town[i % C.town.length], k = h * .022, j = () => (r() - .5) * h * .035; if (i % 3 === 2) { const w = h * 1.05, b = h * .66; /* a whiteboard on an easel */
+      return [`<path d="M${x + w * .2} ${y - b} L${x + w * .1} ${y} M${x + w * .8} ${y - b} L${x + w * .9} ${y}" stroke="${SN}" stroke-width="${k * 1.4}" stroke-linecap="round"/><rect x="${x}" y="${y - h}" width="${w}" height="${h * .72}" rx="${h * .05}" fill="${C.board}" stroke="${SN}" stroke-width="${k * 1.6}"/><path d="M${x + w * .14} ${y - h * .9} V${y - h * .4} H${x + w * .86} M${x + w * .16} ${y - h * .45} Q${x + w * .4} ${y - h * .46} ${x + w * .5} ${y - h * .66} T${x + w * .82} ${y - h * .86}" fill="none" stroke="${c}" stroke-width="${k * 1.7}" stroke-linecap="round"/>`, w]; }
+    const w = h * .8, b = h * .58, m = x + w / 2; const o = `M${x + j()} ${y} L${x + j()} ${y - b} L${m + j()} ${y - h} L${x + w + j()} ${y - b} L${x + w + j()} ${y}`;
+    return [`<path d="${o}Z" fill="${C.house}"/><path d="${o}" fill="none" stroke="${SN}" stroke-width="${k * 1.5}" stroke-linejoin="round" stroke-linecap="round"/><path d="M${x - 5} ${y - b + 6} L${m + 2} ${y - h - 3} L${x + w + 6} ${y - b + 5}" fill="none" stroke="${c}" stroke-width="${k * 2.4}" stroke-linecap="round" stroke-linejoin="round"/>${win(m - w * .3, y - b * .74, w * .22, w * .24, r() > .2)}${win(m + w * .08, y - b * .74, w * .22, w * .24, r() > .4)}<path d="M${m - w * .1} ${y} v${-b * .34} h${w * .2} V${y}" fill="${W1}"/>`, w]; }
+};
+const tree = (x, y, h, c) => { const w = h * .5; let s = `<rect x="${x - h * .03}" y="${y - h * .12}" width="${h * .06}" height="${h * .13}" fill="#4a3428"/>`;
+  [[.1, 1, .42], [.34, .76, .36], [.58, .52, .42]].forEach(([b, k, t]) => { const yb = y - h * b, hw = w * k / 2; s += `<path d="M${x - hw} ${yb} Q${x - hw * .3} ${yb - h * t * .5} ${x} ${yb - h * t} Q${x + hw * .3} ${yb - h * t * .5} ${x + hw} ${yb} Q${x} ${yb + h * .04} ${x - hw} ${yb}Z" fill="${c}"/><path d="M${x - hw * .46} ${yb - h * t * .5} Q${x - hw * .14} ${yb - h * t * .74} ${x} ${yb - h * t - 1} Q${x + hw * .14} ${yb - h * t * .74} ${x + hw * .46} ${yb - h * t * .5} Q${x + hw * .2} ${yb - h * t * .56} ${x} ${yb - h * t * .42} Q${x - hw * .2} ${yb - h * t * .58} ${x - hw * .46} ${yb - h * t * .5}Z" fill="${SN}"/>`; }); return s; };
+const lamp = (x, y, h) => `${[.36, .27, .18, .1].map(k => `<circle cx="${x}" cy="${y - h}" r="${h * k}" fill="${W1}" opacity=".075"/>`).join('')}<path d="M${x} ${y} V${y - h * .9}" stroke="${C.deep}" stroke-width="${h * .045}" stroke-linecap="round"/><path d="M${x - h * .075} ${y - h * .9} h${h * .15} l${h * .025} ${-h * .16} h${-h * .2}Z" fill="${W1}"/><path d="M${x - h * .12} ${y - h * 1.05} Q${x} ${y - h * 1.2} ${x + h * .12} ${y - h * 1.05}Z" fill="${SN}"/>`;
+const prints = (x, y, s) => D.town === 'kennels' ? `<g transform="translate(${x} ${y}) scale(${s})" fill="${C.snow2}"><ellipse rx="7" ry="5.4"/><circle cx="-8" cy="-7" r="2.7"/><circle cx="-2.7" cy="-10" r="2.7"/><circle cx="3" cy="-10" r="2.7"/><circle cx="8.3" cy="-7" r="2.7"/></g>` : `<ellipse cx="${x}" cy="${y}" rx="${4.4 * s}" ry="${2.2 * s}" fill="${C.snow2}"/>`;
+const hills = (w, h, base, amp, step, r) => { let d = `M-40 ${h} V${base}`, px = -40, py = base; for (let x = -40; x < w + step; x += step) { const y = base - amp * r(); d += ` Q${px + step * .5} ${py} ${(px + x + step) / 2} ${(py + y) / 2}`; px = x + step; py = y; d += ` T${px} ${py}`; } return d + ` V${h}Z`; };
+
+let stepX = 0, H = 0, W = 0, G = 0, U = 1, midTop = 0;
+const DEP = {far:.1, mid:.42, near:.7, front:1};
+function buildWorld() {
+  W = root.clientWidth; H = root.clientHeight; U = wide() ? Math.min(W / 1180, H / 740) : Math.min(W / 390, H / 760); G = H * (wide() ? .215 : .2); stepX = wide() ? W * .5 : W * .9;
+  const gy = H - G, bh = wide() ? H * .21 : H * .215, r = rng(D.seed || 77); midTop = gy - bh * 1.2;
+  const svg = (w, inner) => `<svg width="${w}" height="${H}" viewBox="0 0 ${w} ${H}">${inner}</svg>`, wOf = k => Math.ceil(W + stepX * DEP[k] * (N - 1) + 40);
+  $('#far').innerHTML = svg(wOf('far'), `<path d="${hills(wOf('far'), H, gy - H * .07, H * .11, W * (wide() ? .24 : .5), r)}" fill="${C.far}" opacity=".72"/><path d="${hills(wOf('far'), H, gy - H * .02, H * .075, W * (wide() ? .16 : .34), r)}" fill="${C.far}"/>`);
+  let s = '', x = bh * .1, i = 0; const w = wOf('mid'); s += `<path d="${hills(w, H, gy + 4, bh * .1, W * .4, r)}" fill="${C.snow2}"/>`; let pts = [];
+  while (x < w) { const k = bh * (.56 + r() * .5), [g, bw] = TOWN[D.town](x, gy + 6, k, r, i++); s += g; pts.push([x + bw / 2, gy + 6 - k * .8]); x += bw + bh * (.1 + r() * .2); if (r() > .42) { const th = bh * (.42 + r() * .36); s += tree(x + th * .22, gy + 8, th, C.tree); x += th * .5; } }
+  /* light strings from roof to roof */
+  for (let a = 0; a + 1 < pts.length; a += 1) { if (a % 3 === 2) continue; const [p, q] = [pts[a], pts[a + 1]], sag = Math.abs(q[0] - p[0]) * .22, m = [(p[0] + q[0]) / 2, Math.max(p[1], q[1]) + sag]; s += `<path d="M${p} Q${m} ${q}" fill="none" stroke="${C.deep}" stroke-width="1.6" opacity=".7"/>`;
+    for (let t = .12; t < .95; t += .19) { const bx = (1 - t) ** 2 * p[0] + 2 * t * (1 - t) * m[0] + t * t * q[0], by = (1 - t) ** 2 * p[1] + 2 * t * (1 - t) * m[1] + t * t * q[1], c = C.bulbs[Math.round(t * 5 + a) % C.bulbs.length]; s += `<circle cx="${bx}" cy="${by + 3}" r="${bh * .042}" fill="${c}" opacity=".28"/><circle cx="${bx}" cy="${by + 3}" r="${bh * .019}" fill="${c}"/>`; } }
+  $('#mid').innerHTML = svg(w, s);
+  s = ''; const wn = wOf('near'); s += `<path d="${hills(wn, H, gy + G * .2, G * .16, W * .36, r)}" fill="${C.snow}"/>`; for (let a = W * .06; a < wn; a += W * (wide() ? .2 : .52) * (.8 + r() * .5)) s += r() > .4 ? lamp(a, gy + G * .24, bh * .62) : tree(a, gy + G * .26, bh * (.44 + r() * .3), C.tree2);
+  $('#near').innerHTML = svg(wn, s);
+  const wf = wOf('front'); s = `<path d="${hills(wf, H, gy + G * .36, G * .16, W * .5, r)}" fill="#fff"/><path d="${hills(wf, H, gy + G * .52, G * .08, W * .4, r)}" fill="${C.snow}"/>`; for (let a = 20, k = 0; a < wf; a += 26 * U, k++) if (Math.floor(k / 14) % 2 === 0) s += prints(a, gy + G * .47 + (k % 2 ? 7 : -3) * U + Math.sin(k * .3) * 5, U * .9);
+  $('#front').innerHTML = svg(wf, s);
+}
+/* the same town, small, under the glass */
+function buildTown() { const r = rng((D.seed || 77) + 5); let s = `<circle cx="300" cy="92" r="26" fill="#fff3cf"/><circle cx="300" cy="92" r="36" fill="#fff3cf" opacity=".1"/><circle cx="300" cy="92" r="46" fill="#fff3cf" opacity=".07"/><circle cx="300" cy="92" r="60" fill="#fff3cf" opacity=".05"/><path d="M0 330 Q90 226 190 290 T400 262 V400 H0Z" fill="${C.far}" opacity=".6"/>`, x = 18, i = 0;
+  for (const h of [92, 116, 0, 104, 84]) { if (!h) { x = 262; continue; } const [g, w] = TOWN[D.town](x, 330, D.town === 'tents' ? h * .72 : h, r, i++); s += g; x += w + 8; }
+  $('#town').innerHTML = s + tree(118, 336, 78, C.tree) + tree(276, 338, 70, C.tree); }
+
+/* ── snow inside the glass. calm → lifted and whirled → settled, as one closed loop, so the GIF is seamless ── */
+const FL = (() => { const r = rng(9); return Array.from({length: 190}, (_, i) => ({a: r() * TAU, d: Math.sqrt(r()) * .93, n: 1 + Math.floor(r() * 3), rx: (r() * 2 - 1) * .82, ry: .66 + r() * .16, z: .5 + r() * 1.1, f: i % 4 === 0, y0: r() * 2, k: 1 + Math.floor(r() * 2), w: r() * TAU, dl: r() * .16})); })();
+const flk = $('#flakes'), fx = flk.getContext('2d');
+function sizeFlakes() { const d = $('.ball').clientWidth, p = Math.min(2, devicePixelRatio || 1); flk.width = flk.height = d * p; }
+function flakes(q, t) { /* q: 0…1 through a shake, t: 0…1 through the slow fall */
+  const S = flk.width, R = S / 2; fx.clearRect(0, 0, S, S); fx.fillStyle = '#fff';
+  for (const p of FL) { let x, y;
+    if (p.f) { y = ((p.y0 + t * 2 * p.k) % 2) - 1; x = p.rx + Math.sin(t * TAU * p.k + p.w) * .05; } else { x = p.rx; y = p.ry; }
+    const u = clamp((q - p.dl * .5) / (1 - p.dl), 0, 1), up = u < .16 ? ease(u / .16) : u > .58 ? 1 - ease((u - .58) / .42) : 1, ang = p.a + TAU * p.n * ease(u), sx = Math.cos(ang) * p.d, sy = Math.sin(ang) * p.d * .92 - .04;
+    x += (sx - x) * up; y += (sy - y) * up; const m = Math.hypot(x, y); if (m > .965) { x *= .965 / m; y *= .965 / m; }
+    fx.globalAlpha = p.f ? .9 : .25 + .72 * up; fx.beginPath(); fx.arc(R + x * R, R + y * R, p.z * S / 175, 0, TAU); fx.fill(); } }
+const wob = q => q <= 0 || q >= .3 ? 0 : Math.sin(q / .3 * Math.PI * 7) * (1 - q / .3) * 9;
+
+/* ── words ── */
+const set = (s, h) => { $(s).innerHTML = h; };
+set('#gk', T.gift.k); set('#gh', T.gift.h); set('#gp', GIF ? T.gift.gifp || T.gift.p : T.gift.p); set('#open', GIF ? T.gift.gifb || T.gift.b : T.gift.b); set('#os', T.gift.s); set('#p1', T.gift.to); if ((T.gift.to || '').length > 15) { const p1 = $('#p1'); p1.style.fontSize = 'calc(var(--D)*' + Math.max(.03, .056 * 15 / T.gift.to.length).toFixed(4) + ')'; p1.style.whiteSpace = 'nowrap'; } set('#p2', T.gift.from); set('#skip', T.gift.skip); $('#skip').href = link('');
+$('#globe').setAttribute('aria-label', T.gift.b); $('#gart').src = D.globeArt; $('#barLogo').src = D.icon; set('#barT', T.bar);
+if (langs.length > 1) $('#lang').innerHTML = langs.map(l => `<a class="${l === L ? 'on' : ''}" href="${location.pathname.split('/').pop() || 'wrapped.html'}?lang=${l}">${D.names[l]}</a>`).join('');
+const bow = '<svg viewBox="0 0 40 40"><path d="M20 21C11 7 3 9 4 17s10 7 16 4c6 3 15 4 16-4s-7-10-16 4Z" fill="#fff"/><path d="M19 22l-7 13M21 22l7 13" stroke="#fff" stroke-width="4" stroke-linecap="round"/><circle cx="20" cy="20" r="4.6" fill="' + C.warm + '"/></svg>';
+const rv = i => `class="rv" style="--i:${i}"`, rvc = (c, i, st = '') => `class="${c} rv" style="--i:${i};${st}"`;
+T.cards.forEach((c, n) => { let i = 0, h = c.k ? `<div class="k">${c.k}</div>` : '';
+  if (c.big && c.bigFirst) h += `<div ${rvc('big' + (c.big.length > 5 ? ' r' : ''), i++)}>${c.big}${c.star ? '<i>★</i>' : ''}</div>` + (c.lab ? `<div ${rvc('lab', i++)}>${c.lab}</div>` : '');
+  if (c.h) h += `<h2 ${rv(i++)}>${c.h}</h2>`;
+  if (c.big && !c.bigFirst) h += `<div ${rvc('big' + (c.big.length > 5 ? ' r' : ''), i++)}>${c.big}${c.star ? '<i>★</i>' : ''}</div>` + (c.lab ? `<div ${rvc('lab', i++)}>${c.lab}</div>` : '');
+  if (c.p) h += `<p ${rvc('p', i++)}>${c.p}</p>`;
+  if (c.nums) h += `<div class="nums">${c.nums.map(x => `<div ${rv(i++)}><div class="big r">${x.n}</div><div class="lab">${x.t}</div></div>`).join('')}</div>`;
+  if (c.quotes) h += `<div class="qs">${c.quotes.map(x => `<div ${rvc('q', i++)}>${x.q}<small>${x.by}</small></div>`).join('')}</div>`;
+  if (c.rows) h += `<div class="rows">${c.rows.map(x => `<div ${rvc('row', i++)}><b>${x.n}</b><span>${x.t}</span></div>`).join('')}</div>`;
+  if (c.ideas) h += `<div class="ideas">${c.ideas.map((x, k) => `<div ${rvc('idea', i++, '--c:' + C.wraps[k % C.wraps.length])}><span class="bow">${bow}</span><div>${x.t}<small>${x.r}</small></div></div>`).join('')}</div>`;
+  if (c.note) h += `<div ${rvc('note', i++)}>${c.note}</div>`;
+  if (c.chip) h += `<div ${rv(i++)}><span class="chip">${c.chip}</span></div>`;
+  if (c.end) h += `<div ${rvc('btns', i++)}><a href="${link('view=proto')}">${T.b1}<span>→</span></a><a href="${link('')}">${T.b2}<span>→</span></a><a href="${D.demo}">${T.b3}<span>↗</span></a></div><button ${rvc('replay', i++)} data-replay>${T.replay}</button>`;
+  const e = document.createElement('section'); e.className = 'txt'; e.innerHTML = h; $('#texts').appendChild(e);
+  const s = document.createElement('div'); s.className = 'src'; s.innerHTML = c.src || ''; $('#texts').appendChild(s);
+  let p = null; if (c.pic) { p = document.createElement('div'); p.className = 'pic' + (c.shot ? ' shot' : ''); p.innerHTML = `<img src="${c.pic}" alt="${c.alt || ''}">`; }
+  if (c.hang) { p = document.createElement('div'); p.className = 'hang'; p.innerHTML = c.hang.map((x, k) => `<figure style="--dl:${-k * 1.7}s"><img src="${x}" alt=""></figure>`).join(''); }
+  if (p) $('#pics').appendChild(p); c._ = {e, s, p}; });
+
+/* ── place the pictures under the words: a phone always starts below its text and stands in the snow ── */
+function layout() { const gy = H - G, picsB = gy + G * .5;
+  T.cards.forEach(c => { const {e, s, p} = c._; const bottom = e.offsetTop + e.offsetHeight; c._.b = bottom;
+    if (!p) return;
+    if (c.pic) { const top = wide() ? H * .15 : bottom + 20 * U, w = wide() ? Math.min(W * .25, H * .37) : Math.min(W * .56, 226 * U); const vis = picsB - top; p.style.cssText = `width:${w}px;top:${top}px;height:${Math.max(0, vis)}px;overflow:hidden;` + (wide() ? `left:${W * .62}px` : `left:${(W - w) / 2}px`); p.style.display = vis < 90 * U ? 'none' : ''; }
+    else { const f = [...p.children], n = f.length, top = wide() ? H * .2 : bottom + 34 * U, room = gy - G * .1 - top; p.style.top = top + 'px'; p.style.height = room + 'px';
+      f.forEach((g, k) => { const w = wide() ? Math.min(W * .125, room / 2.35) : Math.min(W * .27, room / 2.35); g.style.width = w + 'px'; g.style.left = (wide() ? W * .53 + k * w * 1.14 : (W - n * w - (n - 1) * 14 * U) / 2 + k * (w + 14 * U)) + 'px'; const d = [6, 34, 14, 40][k % 4] * U; g.style.top = d + 'px'; g.style.setProperty('--h', d + 8 * U + 'px'); }); } }); }
+
+/* ── progress: a string of bulbs, one lit per card ── */
+function bulbs() { const w = W, y0 = 8 * U, seg = w / N; let s = '', d = `M0 ${y0}`; for (let i = 0; i < N; i++) d += ` Q${seg * (i + .5)} ${y0 + 20 * U} ${seg * (i + 1)} ${y0}`; s = `<path d="${d}" fill="none" stroke="rgba(255,255,255,.55)" stroke-width="1.5"/>`;
+  for (let i = 0; i < N; i++) { const c = C.bulbs[i % C.bulbs.length], x = seg * (i + .5), y = y0 + 10 * U; s += `<g class="bu" data-i="${i}"><circle cx="${x}" cy="${y + 9 * U}" r="${15 * U}" fill="${c}" opacity="0"/><rect x="${x - 2.6 * U}" y="${y - 2 * U}" width="${5.2 * U}" height="${5 * U}" rx="1" fill="#d9dcea"/><path d="M${x} ${y + 17 * U} C${x - 8 * U} ${y + 12 * U} ${x - 5 * U} ${y + 3 * U} ${x} ${y + 3 * U} C${x + 5 * U} ${y + 3 * U} ${x + 8 * U} ${y + 12 * U} ${x} ${y + 17 * U}Z" fill="${c}"/></g>`; }
+  $('#bulbs').innerHTML = `<svg viewBox="0 0 ${w} ${44 * U}" preserveAspectRatio="none">${s}</svg>`; litBulbs(); }
+function litBulbs() { document.querySelectorAll('.bu').forEach((g, i) => { const on = i < cur, now = i === cur; g.children[2].style.opacity = on || now ? 1 : .26; g.children[0].style.opacity = now ? .2 + .4 * prog : on ? .28 : 0; }); }
+
+/* ── sky, snow, fireworks ── */
+const sctx = $('#stars').getContext('2d'), nctx = $('#snow').getContext('2d'), wctx = $('#fw').getContext('2d'), PR = Math.min(2, devicePixelRatio || 1);
+function sizeCanvas() { for (const id of ['#stars', '#snow', '#fw']) { const c = $(id); c.width = W * PR; c.height = H * PR; c.getContext('2d').setTransform(PR, 0, 0, PR, 0, 0); } }
+const ST = (() => { const r = rng(31); return Array.from({length: 110}, () => [r(), r() * .6, .5 + r() * 1.1, r() * TAU]); })(), SF = (() => { const r = rng(55); return Array.from({length: 90}, () => [r(), r(), .8 + r() * 2.2, .4 + r() * .8, r() * TAU]); })();
+let starA = .7;
+function stars(t) { sctx.clearRect(0, 0, W, H); sctx.fillStyle = '#fff'; for (const [x, y, s, p] of ST) { sctx.globalAlpha = starA * (.35 + .5 * (.5 + .5 * Math.sin(t * TAU * 2 + p))); sctx.beginPath(); sctx.arc(x * W, y * H, s, 0, TAU); sctx.fill(); } }
+function snowfall(t) { nctx.clearRect(0, 0, W, H); nctx.fillStyle = '#fff'; for (const [x, y, s, v, p] of SF) { const yy = ((y + t * v * .055) % 1) * (H + 20) - 10, xx = ((x + Math.sin(t * .5 + p) * .015 + 1) % 1) * W; nctx.globalAlpha = .62; nctx.beginPath(); nctx.arc(xx, yy, s * (wide() ? 1.15 : 1), 0, TAU); nctx.fill(); } }
+const FW = (() => { const r = rng(12); return Array.from({length: 9}, (_, i) => ({t: i * .62, x: r(), y: r(), n: 34 + Math.floor(r() * 16), c: i, r: .6 + r() * .5, s: r()})); })();
+function fire(t) { wctx.clearRect(0, 0, W, H); if (t < 0) return; const LOOP = 5.6, [x0, x1, y0, y1] = wide() ? [.56, .95, .14, .5] : [.1, .9, .5, .68];
+  for (const f of FW) { const a = ((t - f.t) % LOOP + LOOP) % LOOP; if (t < f.t || a > 2.1) continue; const cx = (x0 + (x1 - x0) * f.x) * W, cy = (y0 + (y1 - y0) * f.y) * H;
+    if (a < .5) { const e = 1 - (1 - a / .5) ** 2, y = H - G + (cy - H + G) * e; wctx.globalAlpha = .9; wctx.strokeStyle = C.warm; wctx.lineWidth = 2; wctx.beginPath(); wctx.moveTo(cx, y + 26 * (1 - e)); wctx.lineTo(cx, y); wctx.stroke(); continue; }
+    const b = (a - .5) / 1.6, e = 1 - (1 - b) ** 3, R = Math.min(W, H) * (wide() ? .19 : .22) * f.r; for (let k = 0; k < f.n; k++) { const g = k / f.n * TAU + f.s, rr = R * e * (k % 2 ? 1 : .62), x = cx + Math.cos(g) * rr, y = cy + Math.sin(g) * rr + 26 * b * b; wctx.globalAlpha = (1 - b) ** 1.2; wctx.strokeStyle = C.bulbs[(f.c + (k % 2)) % C.bulbs.length]; wctx.lineWidth = 2.6; wctx.lineCap = 'round'; wctx.beginPath(); wctx.moveTo(cx + Math.cos(g) * rr * .84, cy + Math.sin(g) * rr * .84 + 22 * b * b); wctx.lineTo(x, y); wctx.stroke(); } } }
+
+/* ── going through the evening ── */
+const SKY = D.sky, mix = (a, b, t) => { const p = h => [1, 3, 5].map(i => parseInt(h.slice(i, i + 2), 16)), [x, y] = [p(a), p(b)]; return '#' + x.map((v, i) => Math.round(v + (y[i] - v) * t).toString(16).padStart(2, '0')).join(''); };
+function sky(n) { let s; const last = N - 1, mid = N - 2; if (n < 0) s = SKY.gift || SKY.dusk; else if (n >= last) s = SKY.dawn; else if (n === mid) s = SKY.midnight; else { const t = clamp(n / 4, 0, 1); s = SKY.dusk.map((c, i) => mix(c, SKY.night[i], t)); }
+  s.forEach((c, i) => root.style.setProperty('--s' + (i + 1), c)); root.classList.toggle('dawn', n === last); starA = n < 0 ? .5 : n === last ? .1 : .35 + .5 * clamp(n / 4, 0, 1);
+  const m = $('#moon'); m.style.opacity = n < 0 || n === last ? 0 : 1; const k = clamp(n, 0, 10) / 10;
+  if (wide()) { if (n >= 0 && T.cards[n].pic) m.style.opacity = 0; m.style.left = '0'; m.style.top = '0'; m.style.transform = `translate(${W * (.89 - .3 * k)}px,${H * (.13 + (1 - Math.sin(k * Math.PI)) * .09)}px)`; }
+  else { /* phones: the moon only shows where there is open sky under the words */
+    const c = T.cards[Math.max(0, n)], b = c._ ? c._.b || 0 : 0, sink = Math.max(0, b - midTop + 6 * U), gap = midTop + sink - b, z = 74 * U; m.style.left = '0'; m.style.top = '0';
+    if (n < 0 || c.pic || c.hang || n >= mid || gap < z * 1.25) m.style.opacity = 0; m.style.transform = `translate(${W * (.74 - .3 * k)}px,${b + (gap - z) * .45}px)`; } }
+let cur = -1, prog = 0, paused = false, held = false, t0 = 0, shakeAt = -1, fwAt = 0; const MS = c => c.ms || 8500;
+function show(n) { n = clamp(n, 0, N - 1); cur = n; prog = 0; t0 = performance.now(); sky(n); fwAt = performance.now();
+  const {b} = T.cards[n]._, sink = Math.max(0, b - midTop + (wide() ? 14 : 6) * U);
+  for (const k in DEP) $('#' + k).style.transform = `translate(${-n * stepX * DEP[k]}px,${k === 'mid' ? sink : k === 'near' ? sink * .55 : 0}px)`;
+  T.cards.forEach((c, i) => { const {e, s, p} = c._; e.classList.toggle('on', i === n); s.classList.toggle('on', i === n); e.inert = i !== n; if (p) { p.classList.toggle('on', i === n); p.classList.toggle('gone', i < n); } }); litBulbs(); }
+function start(n) { $('#gift').style.opacity = 0; setTimeout(() => $('#gift').style.visibility = 'hidden', 700); $('#gift').inert = true; $('#story').classList.add('on'); show(n || 0); }
+function home() { cur = -1; $('#story').classList.remove('on'); const g = $('#gift'); g.style.visibility = ''; g.style.opacity = 1; g.inert = false; $('#globe').style.transform = ''; $('#flash').style.opacity = 0; opening = false; sky(-1); $('#globe').focus({preventScroll: true}); }
+let opening = false;
+function open() { if (opening) return; opening = true; if (RM) return start(0); shakeAt = performance.now(); const g = $('#globe');
+  setTimeout(() => { const o = $('.ball').getBoundingClientRect(), dx = innerWidth / 2 - (o.left + o.width / 2), dy = innerHeight / 2 - (o.top + o.height / 2); g.style.transformOrigin = '50% 40%';
+    g.animate([{transform: 'none'}, {transform: `translate(${dx}px,${dy}px) scale(5.5)`}], {duration: 1000, easing: 'cubic-bezier(.6,0,.6,1)', fill: 'forwards'}).id = 'zoom';
+    $('#flash').animate([{opacity: 0}, {opacity: 0, offset: .55}, {opacity: 1}], {duration: 950, fill: 'forwards'}); }, 1500);
+  setTimeout(() => { start(0); g.getAnimations().forEach(a => a.cancel()); g.style.transformOrigin = ''; $('#flash').getAnimations().forEach(a => a.cancel()); $('#flash').animate([{opacity: 1}, {opacity: 0}], {duration: 900}); }, 2480); }
+
+const born = performance.now();
+function frame(now) { const t = (now - born) / 1000;
+  if (cur < 0) { const q = shakeAt < 0 ? 0 : (now - shakeAt) / 5200; if (q >= 1) shakeAt = -1; flakes(clamp(q, 0, 1), (t / 9) % 1); if (!drag && $('#globe').getAnimations().length === 0) $('#globe').style.transform = q > 0 && q < .3 ? `rotate(${wob(q)}deg)` : ''; }
+  else { snowfall(t); if (cur === N - 2) fire((now - fwAt) / 1000 - .5); else wctx.clearRect(0, 0, W, H);
+    if (!paused && !held && !document.hidden && cur < N - 1) { prog = (now - t0) / MS(T.cards[cur]); if (prog >= 1) show(cur + 1); } else t0 = now - prog * MS(T.cards[cur]); litBulbs(); }
+  stars(t / 6.4 % 1); requestAnimationFrame(frame); }
+function size() { buildWorld(); sizeCanvas(); sizeFlakes(); layout(); bulbs(); }
+
+/* ── hands: shake it by dragging, tapping or pressing Enter ── */
+let drag = null, moved = 0; const gl = $('#globe');
+gl.addEventListener('pointerdown', e => { if (GIF) return; drag = {x: e.clientX, l: e.clientX, d: 0, turns: 0}; moved = 0; gl.setPointerCapture(e.pointerId); });
+gl.addEventListener('pointermove', e => { if (!drag) return; const dx = e.clientX - drag.x, v = e.clientX - drag.l; if (Math.sign(v) && Math.sign(v) !== drag.d) { drag.turns++; drag.d = Math.sign(v); } drag.l = e.clientX; moved = Math.max(moved, Math.abs(dx)); gl.style.transform = `rotate(${clamp(dx / 9, -14, 14)}deg)`; if (Math.abs(dx) > 14 && shakeAt < 0) shakeAt = performance.now(); if (drag.turns > 4) { drag = null; open(); } });
+const up = () => { if (!drag) return; drag = null; open(); }; gl.addEventListener('pointerup', up); gl.addEventListener('pointercancel', () => { drag = null; });
+gl.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); open(); } }); $('#open').onclick = open;
+let hold = 0; const tap = $('#tap');
+tap.addEventListener('pointerdown', () => { hold = performance.now(); held = true; }); tap.addEventListener('pointerup', e => { held = false; if (performance.now() - hold > 450) return; show(cur + (e.clientX < innerWidth * .3 ? -1 : 1)); }); tap.addEventListener('pointercancel', () => held = false);
+$('#texts').addEventListener('click', e => { if (e.target.closest('[data-replay]')) show(0); else if (!e.target.closest('a,button')) show(cur + (e.clientX < innerWidth * .3 ? -1 : 1)); });
+$('#prev').onclick = () => show(cur - 1); $('#next').onclick = () => show(cur + 1); $('#close').onclick = home;
+$('#pause').onclick = () => { paused = !paused; $('#pause').setAttribute('aria-label', paused ? 'Play' : 'Pause'); $('#pause path').setAttribute('d', paused ? 'M7 4l9 6-9 6z' : 'M7 4v12M13 4v12'); };
+addEventListener('keydown', e => { if (cur < 0) return; if (e.key === 'ArrowRight') show(cur + 1); if (e.key === 'ArrowLeft') show(cur - 1); if (e.key === 'Escape') home(); });
+let rz; addEventListener('resize', () => { clearTimeout(rz); rz = setTimeout(() => { size(); if (cur >= 0) show(cur); else sky(-1); }, 150); });
+
+/* ── soft lights behind the globe ── */
+{ const r = rng(D.seed || 21); let s = ''; const n = GIF ? 9 : 17; for (let i = 0; i < n; i++) { const z = (GIF ? 30 : 34) + r() * (GIF ? 44 : 78); s += `<i style="--x:${(r() * 104 - 4).toFixed(1)}%;--y:${(r() * 62).toFixed(1)}%;--s:${z.toFixed(0)}px;--c:${C.bulbs[i % C.bulbs.length]};--dl:${(-r() * 3.2).toFixed(2)}s"></i>`; } $('#bokeh').innerHTML = s; }
+if (GIF) { root.classList.add('gif'); if (SQ) root.classList.add('sq'); }
+buildTown(); sky(-1); size();
+if (GIF) {
+  const m = T.gift.minis, pos = SQ ? [[26, 250], [432, 214], [40, 398]] : [[312, 16], [484, 26], [432, 244]]; $('#minis').innerHTML = m.map((x, i) => `<div class="mini" style="left:${pos[i][0]}px;top:${pos[i][1]}px"><b>${x.n}</b>${x.t}</div>`).join('');
+  window.GIF_MS = 6400; const CSSA = () => document.getAnimations();
+  window.gifAt = ms => { const q = clamp((ms - 700) / 5400, 0, 1), t = ms / 6400; CSSA().forEach(a => { a.pause(); a.currentTime = 3200; }); flakes(q, t); stars(0); gl.style.transform = `rotate(${wob(q)}deg)`;
+    document.querySelectorAll('.mini').forEach((e, i) => { const a = 1900 + i * 230, z = 5250 + i * 110, k = ms < a ? 0 : ms < a + 380 ? (ms - a) / 380 : ms < z ? 1 : ms < z + 260 ? 1 - (ms - z) / 260 : 0, b = k < 1 && ms < a + 380 ? 1 + 1.9 * (k - 1) ** 3 + .9 * (k - 1) ** 2 : k; e.style.opacity = clamp(k * 1.6, 0, 1); e.style.transform = `translateY(${(1 - b) * 26}px) scale(${.7 + .3 * b}) rotate(${[-3, 2.5, -2][i]}deg)`; }); };
+  gifAt(+(Q.get('t') || 0));
+} else { requestAnimationFrame(frame); if (Q.has('card')) start(+Q.get('card') - 1); else if (Q.has('open')) open(); if (Q.has('still')) paused = true; }
+document.fonts.ready.then(() => { layout(); bulbs(); if (cur >= 0) show(cur); });
+addEventListener('load', () => { layout(); if (cur >= 0) show(cur); });
+window.__globe = {show, home, open, get cur() { return cur; }, N, box: () => T.cards.map(c => c._)};
+})();
+</script>
+</body>
+</html>
