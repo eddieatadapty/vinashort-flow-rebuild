@@ -1,0 +1,79 @@
+{
+ "flows": [
+  {
+   "channel": "App Store page",
+   "audience": "romance",
+   "headline": "Mr. Shi’s Stand-In Ex",
+   "paywall_opens_on": "Keep watching Mr. Shi’s Stand-In Ex, Monthly VIP $19.99 picked as the better value",
+   "note": "episode 1 of the page’s own show at once, then three free episodes watched before any price"
+  },
+  {
+   "channel": "App Store page",
+   "audience": "revenge",
+   "headline": "Billionaire’s Betrayal",
+   "paywall_opens_on": "Episode 7 of Billionaire’s Betrayal is locked, coins first, 1000 picked",
+   "note": "Day 1 of the check-in done on the first launch: 110 coins before any price"
+  },
+  {
+   "channel": "App Store page",
+   "audience": "fantasy",
+   "headline": "A Date with the God of Wealth",
+   "paywall_opens_on": "A Date with the God of Wealth is VIP only, Weekly VIP $6.99 picked",
+   "note": "the show and the picked one saved to Favorite shows before any price"
+  }
+ ],
+ "prices": {
+  "weekly": "$6.99",
+  "monthly": "$19.99",
+  "trial": "none",
+  "coins": "300 for $2.99, 1000 for $9.99, 1500 for $14.99, 3000 for $19.99",
+  "offer_on_close": "300 coins for $0.99, once (VinaShort 300 Coins (One Time))",
+  "source": "App Store listing (US), In-App Purchases"
+ },
+ "today": {
+  "text": "every install meets the same VIP paywall, “Unlock Premium”, with “This is a purchase instruction.” listed four times and “Great value” on Weekly",
+  "source": "audit_frames"
+ },
+ "asks": [
+  "What pulls you into a love story?",
+  "Whose comeback do you want next?",
+  "What do you want to watch next?"
+ ],
+ "paywall": {
+  "headline": "Unlock Premium",
+  "uses_answers": false
+ },
+ "rebuild": "each audience’s store page opens its own first launch: its show’s episode 1 at once, one question, a first win, and a lock that names the show",
+ "ideas": [
+  {
+   "n": 1,
+   "title": "Open on the show the page promised",
+   "screen": "Episode 1",
+   "outcome": "day-1 retention +5–10%"
+  },
+  {
+   "n": 2,
+   "title": "A first win before any price",
+   "screen": "Check-in",
+   "outcome": "first-week retention +5–10%"
+  },
+  {
+   "n": 3,
+   "title": "Lock at the cliffhanger, and name the show",
+   "screen": "Coins",
+   "outcome": "first purchases +10–20%"
+  },
+  {
+   "n": 4,
+   "title": "Say what VIP gives, make Monthly the value",
+   "screen": "VIP",
+   "outcome": "VIP purchases +5–15%"
+  },
+  {
+   "n": 5,
+   "title": "Catch the people who close it",
+   "screen": "If they close",
+   "outcome": "first purchases +3–8%"
+  }
+ ]
+}
